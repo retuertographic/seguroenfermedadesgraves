@@ -15,7 +15,7 @@ matriz: "https://retuertoyasociados.com"
 gtm: "GTM-MFL87WJD"
 
 # Verificación de la web en Google Search Console y en Bing. No borrar: quitar estos códigos anula la verificación.
-verificacion_google: ""
+verificacion_google: "Gwp1x-SClpD_QTe18Wf4PViKTjGfbi6cZ9szFsoQw50"
 verificacion_bing: "95010BC3C75EF6D6437E3019FDC05304"
 
 # Sin tema: la web lleva su propio CSS (assets/styles.css, el mismo que la matriz).
